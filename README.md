@@ -1,6 +1,6 @@
 <div align="center">
 
-# Max Hounkpatin
+# Max Andrius Hounkpatin
 ### Entrepreneur Tech & Formateur | Fondateur [@Max_Adis](https://maxadis.vercel.app)
 
 **Spécialiste en Électronique, Robotique, IoT & Intelligence Artificielle**
